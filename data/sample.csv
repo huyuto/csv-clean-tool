@@ -1,0 +1,7 @@
+id,name,price,stock,category
+1,Apple,150,10,Fruit
+2,Banana,0,20,Fruit
+3,Carrot,120,15,Vegetable
+4,Donut,0,8,Sweets
+5,Egg,300,,Food
+6,Fish,500,12,Food
